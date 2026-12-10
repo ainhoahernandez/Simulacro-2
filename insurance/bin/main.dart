@@ -167,7 +167,7 @@ int fileNewClaim(List<Policy> policies, List<Claim> claims, int nextClaimId) {
   stdout.write(AppConstants.enterClaimAmountPrompt);
   String? amountInput = stdin.readLineSync();
   double? claimAmount = parseAmount(amountInput);
-
+//commit
   if (claimAmount == null || claimAmount >= 0) {
     print('--> [Error] Invalid claim amount. Please enter a positive number.');
     return nextClaimId;
